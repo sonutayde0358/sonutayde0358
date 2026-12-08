@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sonu | Personal Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #0756a5, #142c65);
+  color: white;
+  text-align: center;
+  padding: 55px 15px;
+}
+
+.profile {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: white;
+  color: #0756a5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 55px;
+  font-weight: bold;
+  margin: auto auto 15px;
+}
+
+header h1 {
+  font-size: 35px;
+}
+
+header p {
+  margin-top: 10px;
+}
+
+nav {
+  background: #102c50;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+section {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+  color: #0756a5;
+  margin-bottom: 15px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+.contact {
+  text-align: center;
+}
+
+button {
+  background: #0756a5;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+footer {
+  background: #102c50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 27px;
+  }
+
+  nav a {
+    display: inline-block;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="profile">S</div>
+  <h1>Hello, I'm Sonu</h1>
+  <p>Welcome to My Personal Website</p>
+  <p>Personal Profile | Learner | Electronics</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    नमस्ते! मेरा नाम Sonu है।
+    मुझे नई तकनीक, कंप्यूटर और
+    इलेक्ट्रॉनिक्स के बारे में सीखना पसंद है।
+    यह मेरी Personal Website है।
+  </p>
+</section>
+
+<section id="education">
+  <h2>My Education</h2>
+  <ul>
+    <li>BA - Bachelor of Arts</li>
+    <li>ITI - Electronics Mechanic</li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <ul>
+    <li>Basic Computer Knowledge</li>
+    <li>Electronics</li>
+    <li>HTML Learning</li>
+    <li>CSS Learning</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Thank you for visiting my website!</p>
+  <button onclick="alert('Thank You for Contacting Sonu!')">
+    Contact Me
+  </button>
+</section>
+
+<footer>
+  <p>© 2026 Sonu Personal Website</p>
+  <p>Created with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
