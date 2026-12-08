@@ -12,25 +12,27 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
   font-family: Arial, sans-serif;
   background: #f1f5f9;
   color: #222;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
+/* HEADER */
 header {
   background: linear-gradient(135deg, #0756a5, #142c65);
   color: white;
   text-align: center;
-  padding: 55px 15px;
+  padding: 65px 15px;
 }
 
 .profile {
-  width: 110px;
-  height: 110px;
+  width: 115px;
+  height: 115px;
   border-radius: 50%;
   background: white;
   color: #0756a5;
@@ -39,76 +41,131 @@ header {
   align-items: center;
   font-size: 55px;
   font-weight: bold;
-  margin: auto auto 15px;
+  margin: auto auto 18px;
+  border: 4px solid #ffffff80;
 }
 
 header h1 {
-  font-size: 35px;
+  font-size: 36px;
 }
 
 header p {
   margin-top: 10px;
 }
 
+/* NAVIGATION */
 nav {
   background: #102c50;
-  padding: 15px;
+  padding: 16px 10px;
   text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  margin: 8px;
-  font-size: 14px;
+  margin: 8px 12px;
+  font-size: 15px;
 }
 
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* SECTIONS */
 section {
   max-width: 850px;
   margin: 25px auto;
-  padding: 25px;
+  padding: 30px;
   background: white;
-  border-radius: 12px;
+  border-radius: 14px;
   width: 90%;
-  box-shadow: 0 3px 12px #00000012;
+  box-shadow: 0 4px 15px #00000012;
 }
 
 h2 {
   color: #0756a5;
   margin-bottom: 15px;
+  font-size: 25px;
 }
 
 ul {
   padding-left: 22px;
 }
 
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 13px 22px;
+  margin: 12px 6px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(-3px);
+}
+
+.whatsapp {
+  background: #25D366;
+}
+
+.resume {
+  background: #0756a5;
+}
+
+/* CONTACT */
 .contact {
   text-align: center;
 }
 
-button {
-  background: #0756a5;
-  color: white;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 7px;
-  cursor: pointer;
+/* SOCIAL MEDIA */
+.social {
+  margin-top: 20px;
 }
 
+.social a {
+  display: inline-block;
+  color: #0756a5;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
+
+/* FOOTER */
 footer {
   background: #102c50;
   color: white;
   text-align: center;
-  padding: 20px;
+  padding: 25px 15px;
+  margin-top: 35px;
 }
 
+/* MOBILE DESIGN */
 @media(max-width: 600px) {
   header h1 {
-    font-size: 27px;
+    font-size: 28px;
   }
 
   nav a {
     display: inline-block;
+    margin: 5px;
+  }
+
+  section {
+    padding: 22px;
+  }
+
+  .btn {
+    display: block;
+    margin: 12px auto;
+    max-width: 250px;
   }
 }
 </style>
@@ -116,13 +173,18 @@ footer {
 
 <body>
 
+<!-- HEADER -->
 <header>
   <div class="profile">S</div>
+
   <h1>Hello, I'm Sonu</h1>
+
   <p>Welcome to My Personal Website</p>
+
   <p>Personal Profile | Learner | Electronics</p>
 </header>
 
+<!-- NAVIGATION -->
 <nav>
   <a href="#about">About</a>
   <a href="#education">Education</a>
@@ -130,8 +192,10 @@ footer {
   <a href="#contact">Contact</a>
 </nav>
 
+<!-- ABOUT -->
 <section id="about">
   <h2>About Me</h2>
+
   <p>
     नमस्ते! मेरा नाम Sonu है।
     मुझे नई तकनीक, कंप्यूटर और
@@ -140,16 +204,20 @@ footer {
   </p>
 </section>
 
+<!-- EDUCATION -->
 <section id="education">
   <h2>My Education</h2>
+
   <ul>
     <li>BA - Bachelor of Arts</li>
-    <li>ITI - Electronics Mechanic</li>
+    <li>ITI - Electronics Mechanic (SCVT)</li>
   </ul>
 </section>
 
+<!-- SKILLS -->
 <section id="skills">
   <h2>My Skills</h2>
+
   <ul>
     <li>Basic Computer Knowledge</li>
     <li>Electronics</li>
@@ -158,14 +226,37 @@ footer {
   </ul>
 </section>
 
+<!-- CONTACT -->
 <section id="contact" class="contact">
+
   <h2>Contact Me</h2>
+
   <p>Thank you for visiting my website!</p>
-  <button onclick="alert('Thank You for Contacting Sonu!')">
-    Contact Me
-  </button>
+
+  <!-- WHATSAPP BUTTON -->
+  <a href="https://wa.me/919977438072"
+     target="_blank"
+     rel="noopener"
+     class="btn whatsapp">
+     WhatsApp Me
+  </a>
+
+  <!-- RESUME BUTTON -->
+  <a href="Resume.pdf"
+     download
+     class="btn resume">
+     Download My Resume
+  </a>
+
+  <!-- SOCIAL MEDIA -->
+  <div class="social">
+    <p>Connect With Me</p>
+    <p>Social Media Links Coming Soon!</p>
+  </div>
+
 </section>
 
+<!-- FOOTER -->
 <footer>
   <p>© 2026 Sonu Personal Website</p>
   <p>Created with HTML & CSS</p>
@@ -173,11 +264,3 @@ footer {
 
 </body>
 </html>
-<a href="Resume.pdf" download class="btn resume">
-  Download Resume
-</a>
-<a href="https://wa.me/919977438072"
-   target="_blank" rel="noopener"
-   class="btn whatsapp">
-   WhatsApp Me
-</a>
